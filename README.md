@@ -1,4 +1,4 @@
-readme_content = """# Target Brazil: E-Commerce Business Intelligence Analysis
+"""# Target Brazil: E-Commerce Business Intelligence Analysis
 
 An in-depth SQL and Python-based Business Intelligence analysis of Brazilian E-Commerce data (2016–2018). This project explores customer demographics, ordering trends, seasonality, regional delivery performance, freight dynamics, and payment methods to provide actionable recommendations for business growth and operational optimization.
 
@@ -64,8 +64,3 @@ The project operates on a relational database mapping 8 core entities:
 3. **Targeted Regional Campaigns:** Launch targeted marketing campaigns in states with minimal customer penetration to diversify revenue sources.
 4. **Maintain SP Standards:** Benchmark SP’s highly efficient 8.76-day fulfillment system and standardize its best practices nationally.
 """
-
-with open('README.md', 'w', encoding='utf-8') as f:
-    f.write(readme_content)
-
-print("README.md file written successfully!")
